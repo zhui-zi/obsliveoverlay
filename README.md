@@ -41,4 +41,4 @@ npm run build
 
 ## License
 
-[MITNC-1.0](LICENSE)
+MIT
